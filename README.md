@@ -1,16 +1,22 @@
-## Hi there 👋
+# God Kreative: e-commerce help for small South African sellers
 
-<!--
-**TeeTeewrld/TeeTeewrld** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+God Kreative helps small South African online sellers grow with AI assistance, online store setup, China sourcing data and quality checks.
 
-Here are some ideas to get you started:
+Website: https://teeteewrld.github.io/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Services
+- AI drafts for product listings and social posts, reviewed by a person
+- Digital setup: WhatsApp catalogue, online store, payments and simple analytics
+- China data and supplier research
+- Supplier checks, a free sample per category and a photo report
+
+## First focus
+Pet accessories, beauty tools, and home décor and lighting.
+
+## Status
+Pre-launch. Prices are planned and no payments are taken yet.
+
+## Contact
+WhatsApp +27 73 780 4526 · Phirimarylane06@gmail.com
+
+All rights reserved. Text, design and photos may not be reused without permission.
